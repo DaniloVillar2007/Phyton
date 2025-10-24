@@ -1,0 +1,11 @@
+#o programa verificará se a nota é menor que 5(Reprovado). se não, verifica se a nota
+#é menor que 7(Recuperaçao). Caso nenhuma dessas condições seja verdadeira, imprime "Aprovado"
+nota = float(input("Digite a sua nota: "))
+if nota >=0 and nota < 5:
+    print("Reprovado")
+elif nota >=0 and nota <7: 
+    print("Recuperação")
+elif nota <= 10 and nota >= 7:
+    print("Aprovado")
+else:
+    print("Resposta Inválida")
